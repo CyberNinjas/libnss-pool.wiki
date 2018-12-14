@@ -2,9 +2,9 @@
 
 ## Dependencies
 
-[`#include <nss.h>`](https://sourceware.org/git/?p=glibc.git;a=blob;f=include/nss.h;h=c5b7c04c824a24751857bcb7c5893e4d80c6a147;hb=HEAD)
-[`#include <pwd.h>`](https://sourceware.org/git/?p=glibc.git;a=blob;f=include/pwd.h;h=fc995065d9b1c8bf0f51f537ac893e9e47dd2f17;hb=HEAD)
-[`#include <shadow.h>`](https://sourceware.org/git/?p=glibc.git;a=blob;f=include/shadow.h;h=366ea834829e7686e83d806f97c554b0b494a569;hb=HEAD)
+- [`#include <nss.h>`](https://sourceware.org/git/?p=glibc.git;a=blob;f=include/nss.h;h=c5b7c04c824a24751857bcb7c5893e4d80c6a147;hb=HEAD)
+- [`#include <pwd.h>`](https://sourceware.org/git/?p=glibc.git;a=blob;f=include/pwd.h;h=fc995065d9b1c8bf0f51f537ac893e9e47dd2f17;hb=HEAD)
+- [`#include <shadow.h>`](https://sourceware.org/git/?p=glibc.git;a=blob;f=include/shadow.h;h=366ea834829e7686e83d806f97c554b0b494a569;hb=HEAD)
 
 ## Compiling
 
