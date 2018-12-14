@@ -44,3 +44,5 @@ Example:
 
 - [libnss-extrausers](https://packages.debian.org/en/libnss-extrausers)
 
+- [OpenSSH/Cookbook/Host-based Authentication](https://en.wikibooks.org/wiki/OpenSSH/Cookbook/Host-based_Authentication)
+
