@@ -1,4 +1,4 @@
-**Note: this documentation is for maintainers, and is updated frequently; for official documentation please consult the `libnss-pool` [README](https://github.com/cinek810/libnss-pool#libnss-pool).**
+**Note: this documentation is for maintainers, and is updated frequently; for official documentation please consult the upstream `libnss-pool` [README](https://github.com/cinek810/libnss-pool#libnss-pool).**
 
 ## Dependencies
 
