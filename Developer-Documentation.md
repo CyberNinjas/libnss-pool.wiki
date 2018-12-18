@@ -48,6 +48,8 @@ Example:
 
 - [Name Service Switch (The GNU C Library)](https://www.gnu.org/software/libc/manual/html_node/Name-Service-Switch.html)
 
+- [libnss-ato](https://github.com/donapieppo/libnss-ato)
+
 - [libnss-extrausers](https://packages.debian.org/en/libnss-extrausers)
 
 - [OpenSSH/Cookbook/Host-based Authentication](https://en.wikibooks.org/wiki/OpenSSH/Cookbook/Host-based_Authentication)
